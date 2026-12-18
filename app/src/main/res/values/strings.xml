@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">AdsFly Sample</string>
+    <string name="adsfly_sample_title">AdsFly SDK sample</string>
+    <string name="adsfly_sample_subtitle">Test the configured waterfall or address each provider directly. Every ad handle is released with the screen lifecycle.</string>
+    <string name="adsfly_configuration_title">Configure test ads</string>
+    <string name="adsfly_configuration_subtitle">Reorder providers to define waterfall priority, enable the networks you need, and edit the public test ID for every ad format.</string>
+    <string name="adsfly_manifest_credentials">Manifest test credentials</string>
+    <string name="adsfly_manifest_credentials_note">These are public credentials from the providers’ official sample apps. Production credentials must never be committed.</string>
+    <string name="adsfly_priority">Priority %1$d</string>
+    <string name="adsfly_move_up">Move up</string>
+    <string name="adsfly_move_down">Move down</string>
+    <string name="adsfly_banner_id">Banner ID</string>
+    <string name="adsfly_native_id">Native video ID</string>
+    <string name="adsfly_interstitial_id">Interstitial ID</string>
+    <string name="adsfly_rewarded_id">Rewarded ID</string>
+    <string name="adsfly_apply_configuration">Apply configuration and start testing</string>
+    <string name="adsfly_configuration_locked_note">AdsFly accepts its first configuration for the lifetime of the app process. Restart the sample app to test a different priority order.</string>
+    <string name="adsfly_active_configuration">Active waterfall</string>
+    <string name="adsfly_active_priority">Priority: %1$s</string>
+    <string name="adsfly_request_source">Request source</string>
+    <string name="adsfly_enabled">Ads enabled</string>
+    <string name="adsfly_enabled_description">Disabling ads cancels pending requests and releases owned resources.</string>
+    <string name="adsfly_banner_title">Banner</string>
+    <string name="adsfly_banner_description">An adaptive banner hosted inside an AndroidView-backed FrameLayout.</string>
+    <string name="adsfly_native_title">Native</string>
+    <string name="adsfly_native_description">A media native layout using the same lifecycle-safe AndroidView bridge.</string>
+    <string name="adsfly_interstitial_title">Interstitial</string>
+    <string name="adsfly_interstitial_description">Loads a full-screen ad and shows it when the provider reports success.</string>
+    <string name="adsfly_rewarded_title">Rewarded</string>
+    <string name="adsfly_rewarded_description">Loads a rewarded ad and reports only provider-confirmed rewards.</string>
+    <string name="adsfly_request_ad">Request ad</string>
+    <string name="adsfly_load_and_show">Load and show</string>
+</resources>

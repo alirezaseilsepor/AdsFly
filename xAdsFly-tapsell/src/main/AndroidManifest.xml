@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <meta-data
+            android:name="ir.tapsell.mediation.AUTO_INIT"
+            android:value="false" />
+        <!-- Active Tapsell consumers supply this metadata in their own manifest. -->
+        <meta-data
+            android:name="ir.tapsell.mediation.APPLICATION_KEY"
+            tools:node="remove" />
+    </application>
+</manifest>
