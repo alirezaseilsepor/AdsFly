@@ -1,8 +1,6 @@
 *.iml
 .gradle
 /.kotlin/
-/gradle.properties
-/gradle/gradle-daemon-jvm.properties
 /.idea/
 /.idea
 /.claude
@@ -17,11 +15,9 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
-/build
+build/
 /app/googlePlay/release/
 /captures
 .externalNativeBuild
 .cxx
-/gradlew
-/gradlew.bat
 
